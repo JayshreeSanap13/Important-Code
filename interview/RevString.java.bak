@@ -1,0 +1,17 @@
+class RevString 
+{
+	public static void main(String[] args) 
+	{
+		String str = "Jay";
+		String revstr = "";
+		
+		
+		int i= 0;
+		while(i<str.length()){
+			revstr = str.charAt(i) +revstr;
+			i++;
+			}
+		
+		System.out.println(revstr);
+	}
+}
